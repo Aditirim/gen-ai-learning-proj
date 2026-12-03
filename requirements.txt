@@ -23,3 +23,5 @@ unstructured
 # Utilities
 tiktoken
 numpy
+transformers
+torch
